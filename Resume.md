@@ -1,1 +1,1 @@
-Access my [Resume & Portfolio](https://github.com/Tetrabor/portfolio/blob/main/Michael-Sheleman.pdf)
+Access my [Resume & Portfolio](https://github.com/Tetrabor/portfolio/blob/main/Michael_Sheleman_Portfolio.pdf)
